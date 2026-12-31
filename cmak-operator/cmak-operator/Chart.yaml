@@ -31,6 +31,6 @@ dependencies:
   - name: istio-virtualservice
     version: 0.1.5
     repository: s3://giffgaff-charts
-  - name: external-secret
+  - name: external-secret-resources
     version: 0.1.0
     repository: s3://giffgaff-charts
